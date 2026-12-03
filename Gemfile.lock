@@ -10,7 +10,7 @@ GIT
 GEM
   remote: https://rubygems.org/
   specs:
-    addressable (2.9.1)
+    addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     ansi (1.6.0)
     base64 (0.3.0)
@@ -53,7 +53,7 @@ GEM
     nkf (0.3.0)
     nokogiri (1.17.2-x86_64-linux)
       racc (~> 1.4)
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     racc (1.8.1)
     rake (12.3.3)
     rexml (3.4.4)
